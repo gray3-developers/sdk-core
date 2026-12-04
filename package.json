@@ -1,19 +1,19 @@
 {
   "name": "@gray3/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "packageManager": "pnpm@11.17.0",
   "type": "module",
   "description": "Gray chain catalog, capabilities, pathSlots, credits meters, and GrayError. Single source of truth for chain ids.",
   "license": "MIT",
-  "author": "Grey Holdings",
+  "author": "Gray3",
   "homepage": "https://docs.gray3.io",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/greyholdings/core.git"
+    "url": "git+https://github.com/gray3-developers/sdk-core.git"
   },
   "bugs": {
-    "url": "https://github.com/greyholdings/core/issues"
+    "url": "https://github.com/gray3-developers/sdk-core/issues"
   },
   "keywords": [
     "gray",
